@@ -1,0 +1,7 @@
+E:\clasesProgramacion\tarea2\bin\Debug\tarea2.exe.config
+E:\clasesProgramacion\tarea2\bin\Debug\tarea2.exe
+E:\clasesProgramacion\tarea2\bin\Debug\tarea2.pdb
+E:\clasesProgramacion\tarea2\obj\Debug\tarea2.csproj.AssemblyReference.cache
+E:\clasesProgramacion\tarea2\obj\Debug\tarea2.csproj.CoreCompileInputs.cache
+E:\clasesProgramacion\tarea2\obj\Debug\tarea2.exe
+E:\clasesProgramacion\tarea2\obj\Debug\tarea2.pdb
